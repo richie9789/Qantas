@@ -1,0 +1,829 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - link "Skip to main navigation" [ref=e6] [cursor=pointer]:
+        - /url: "#mainNavigation"
+      - link "Skip to main content" [ref=e7] [cursor=pointer]:
+        - /url: "#mainContent"
+    - generic [ref=e9]:
+      - navigation [ref=e11]:
+        - generic [ref=e13]:
+          - generic [ref=e17]:
+            - link "Home, Qantas Airways Logo" [ref=e20] [cursor=pointer]:
+              - /url: https://www.qantas.com/en-au
+              - generic [ref=e21]: Home, Qantas Airways Logo
+            - link "Qantas and oneworld travel alliance" [ref=e24] [cursor=pointer]:
+              - /url: https://www.qantas.com/en-au/where-we-fly/partner-airlines/oneworld
+              - generic [ref=e25]: Qantas and oneworld travel alliance
+          - navigation "Main Menu" [ref=e26]:
+            - generic [ref=e27]:
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - button "Flights" [ref=e30] [cursor=pointer]
+                - listitem [ref=e31]:
+                  - button "Travel" [ref=e32] [cursor=pointer]
+                - listitem [ref=e33]:
+                  - button "Shop" [ref=e34] [cursor=pointer]
+                - listitem [ref=e35]:
+                  - button "Banking & Insurance" [ref=e36] [cursor=pointer]
+                - listitem [ref=e37]:
+                  - button "Frequent Flyer" [ref=e38] [cursor=pointer]
+                - listitem [ref=e39]:
+                  - button "Qantas for Business" [ref=e40] [cursor=pointer]
+              - link "Help" [ref=e44] [cursor=pointer]:
+                - /url: https://insurance.qantas.com/help-and-support
+                - img [ref=e45]
+                - generic [ref=e46]: Help
+      - banner [ref=e48]:
+        - generic [ref=e50]:
+          - link "Visit the homepage" [ref=e51] [cursor=pointer]:
+            - /url: /
+          - button "Menu" [ref=e53] [cursor=pointer]
+    - status [ref=e54]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - strong [ref=e61]: Info message
+          - paragraph [ref=e63]:
+            - text: Global and domestic events, government advice and travel restrictions may affect your policy coverage. Before your trip, check our
+            - link "travel insurance alerts" [ref=e64] [cursor=pointer]:
+              - /url: https://insurance.qantas.com/travel-insurance/select-date/travel-alerts
+            - text: for the latest information, including updates for Europe and the Middle East.
+        - button "Dismiss" [ref=e65] [cursor=pointer]:
+          - generic [ref=e66]: Dismiss
+    - main [ref=e67]:
+      - generic [ref=e69]:
+        - generic [ref=e76]:
+          - generic [ref=e78]:
+            - strong [ref=e80]: QANTAS TRAVEL INSURANCE
+            - heading "Earn up to 15,000 Qantas Points with every policy.Open disclaimer number 1" [level=1] [ref=e82]:
+              - text: Earn up to 15,000 Qantas Points with every policy.
+              - link "Open disclaimer number 1" [ref=e84] [cursor=pointer]:
+                - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                - superscript [ref=e85]: "1"
+            - generic [ref=e86]:
+              - list [ref=e87]:
+                - listitem [ref=e88]:
+                  - generic [ref=e90]:
+                    - text: Prices from $31 for an Australian policy, and $95 for an international policy.
+                    - link "Open disclaimer number 2" [ref=e92] [cursor=pointer]:
+                      - /url: "#3L12prmNjIipY34gkLjyZI"
+                      - superscript [ref=e93]: "2"
+                - listitem [ref=e94]:
+                  - generic [ref=e96]: Help protect your trip with award-winning travel insurance.
+                - listitem [ref=e97]:
+                  - generic [ref=e99]: Includes cover for non-refundable trip cancellation costs, luggage and personal effects, plus more.
+              - generic [ref=e100]: All policies earn Qantas Points. To earn the maximum amount of points a min. spend of $1,500 applies.
+          - generic [ref=e116]:
+            - generic [ref=e118]:
+              - generic [ref=e120]:
+                - paragraph [ref=e123]: Get a quote
+                - group [ref=e127]:
+                  - generic [ref=e128] [cursor=pointer]:
+                    - radio "Single Trip  i" [checked] [ref=e129]
+                    - paragraph [ref=e131]:
+                      - text: Single Trip
+                      - link " i" [ref=e132]:
+                        - /url: javascript:void(0)
+                  - generic [ref=e133] [cursor=pointer]:
+                    - radio "Annual Multi Trip  i" [ref=e134]
+                    - paragraph [ref=e136]:
+                      - text: Annual Multi Trip
+                      - link " i" [ref=e137]:
+                        - /url: javascript:void(0)
+              - generic [ref=e139]:
+                - text: 
+                - generic [ref=e144]:
+                  - generic [ref=e145] [cursor=pointer]:
+                    - paragraph [ref=e147]: Where are you travelling?*
+                    - link " i" [ref=e148]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e149]:
+                    - textbox "Enter destinations (incl. any stopovers)" [ref=e152]
+                    - generic [ref=e153]:
+                      - generic [ref=e154]: AUSTRALIA
+                      - generic [ref=e155]: ALAND ISLANDS
+                      - generic [ref=e156]: ALASKA
+                      - generic [ref=e157]: ALBANIA
+                      - generic [ref=e158]: ALGERIA
+                      - generic [ref=e159]: AMERICAN SAMOA
+                      - generic [ref=e160]: ANDORRA
+                      - generic [ref=e161]: ANGOLA
+                      - generic [ref=e162]: ANGUILLA
+                      - generic [ref=e163]: ANTARCTICA
+                      - generic [ref=e164]: ANTIGUA AND BARBUDA
+                      - generic [ref=e165]: ARGENTINA
+                      - generic [ref=e166]: ARMENIA
+                      - generic [ref=e167]: ARUBA
+                      - generic [ref=e168]: AUSTRIA
+                      - generic [ref=e169]: AZERBAIJAN
+                      - generic [ref=e170]: BAHAMAS
+                      - generic [ref=e171]: BALI
+                      - generic [ref=e172]: BANGKOK
+                      - generic [ref=e173]: BANGLADESH
+                      - generic [ref=e174]: BARBADOS
+                      - generic [ref=e175]: BELGIUM
+                      - generic [ref=e176]: BELIZE
+                      - generic [ref=e177]: BENIN
+                      - generic [ref=e178]: BERMUDA
+                      - generic [ref=e179]: BHUTAN
+                      - generic [ref=e180]: BOLIVIA
+                      - generic [ref=e181]: BONAIRE, SINT EUSTATIUS AND SABA
+                      - generic [ref=e182]: BOSNIA & HERZEGOVINA
+                      - generic [ref=e183]: BOTSWANA
+                      - generic [ref=e184]: BRAZIL
+                      - generic [ref=e185]: BRUNEI
+                      - generic [ref=e186]: BULGARIA
+                      - generic [ref=e187]: BURUNDI
+                      - generic [ref=e188]: CAMBODIA
+                      - generic [ref=e189]: CAMEROON
+                      - generic [ref=e190]: CANADA
+                      - generic [ref=e191]: CAPE VERDE
+                      - generic [ref=e192]: CAYMAN ISLANDS
+                      - generic [ref=e193]: CHILE
+                      - generic [ref=e194]: CHINA
+                      - generic [ref=e195]: CHRISTMAS ISLAND
+                      - generic [ref=e196]: COCOS (KEELING) ISLANDS
+                      - generic [ref=e197]: COLOMBIA
+                      - generic [ref=e198]: COMOROS
+                      - generic [ref=e199]: COOK ISLANDS
+                      - generic [ref=e200]: COSTA RICA
+                      - generic [ref=e201]: COTE D'IVOIRE
+                      - generic [ref=e202]: CROATIA
+                      - generic [ref=e203]: CURACAO
+                      - generic [ref=e204]: CYPRUS
+                      - generic [ref=e205]: CZECH REPUBLIC
+                      - generic [ref=e206]: DENMARK
+                      - generic [ref=e207]: DJIBOUTI
+                      - generic [ref=e208]: DOMINICA
+                      - generic [ref=e209]: DOMINICAN REPUBLIC
+                      - generic [ref=e210]: EAST TIMOR
+                      - generic [ref=e211]: ECUADOR
+                      - generic [ref=e212]: EGYPT
+                      - generic [ref=e213]: EL SALVADOR
+                      - generic [ref=e214]: EQUATORIAL GUINEA
+                      - generic [ref=e215]: ERITREA
+                      - generic [ref=e216]: ESTONIA
+                      - generic [ref=e217]: ETHIOPIA
+                      - generic [ref=e218]: FALKLAND ISLANDS (MALVINAS)
+                      - generic [ref=e219]: FAROE ISLANDS
+                      - generic [ref=e220]: FIJI
+                      - generic [ref=e221]: FINLAND
+                      - generic [ref=e222]: FRANCE
+                      - generic [ref=e223]: FRENCH GUIANA
+                      - generic [ref=e224]: FRENCH POLYNESIA
+                      - generic [ref=e225]: GABON
+                      - generic [ref=e226]: GAMBIA
+                      - generic [ref=e227]: GEORGIA
+                      - generic [ref=e228]: GERMANY
+                      - generic [ref=e229]: GHANA
+                      - generic [ref=e230]: GIBRALTAR
+                      - generic [ref=e231]: GREECE
+                      - generic [ref=e232]: GREENLAND
+                      - generic [ref=e233]: GRENADA
+                      - generic [ref=e234]: GUADELOUPE
+                      - generic [ref=e235]: GUAM
+                      - generic [ref=e236]: GUATEMALA
+                      - generic [ref=e237]: GUERNSEY
+                      - generic [ref=e238]: GUINEA
+                      - generic [ref=e239]: GUINEA-BISSAU
+                      - generic [ref=e240]: GUYANA
+                      - generic [ref=e241]: HAWAII
+                      - generic [ref=e242]: HONDURAS
+                      - generic [ref=e243]: HONG KONG SAR
+                      - generic [ref=e244]: HUNGARY
+                      - generic [ref=e245]: ICELAND
+                      - generic [ref=e246]: INDIA
+                      - generic [ref=e247]: INDONESIA
+                      - generic [ref=e248]: IRELAND
+                      - generic [ref=e249]: ISLE OF MAN
+                      - generic [ref=e250]: ITALY
+                      - generic [ref=e251]: JAMAICA
+                      - generic [ref=e252]: JAPAN
+                      - generic [ref=e253]: JERSEY
+                      - generic [ref=e254]: JORDAN
+                      - generic [ref=e255]: KAZAKHSTAN
+                      - generic [ref=e256]: KENYA
+                      - generic [ref=e257]: KIRIBATI
+                      - generic [ref=e258]: KOSOVO
+                      - generic [ref=e259]: KYRGYZSTAN
+                      - generic [ref=e260]: LAOS
+                      - generic [ref=e261]: LATVIA
+                      - generic [ref=e262]: LESOTHO
+                      - generic [ref=e263]: LIBERIA
+                      - generic [ref=e264]: LIECHTENSTEIN
+                      - generic [ref=e265]: LITHUANIA
+                      - generic [ref=e266]: LONDON
+                      - generic [ref=e267]: LORD HOWE ISLAND
+                      - generic [ref=e268]: LOS ANGELES
+                      - generic [ref=e269]: LUXEMBOURG
+                      - generic [ref=e270]: MACAU SAR
+                      - generic [ref=e271]: MACEDONIA
+                      - generic [ref=e272]: MADAGASCAR
+                      - generic [ref=e273]: MALAWI
+                      - generic [ref=e274]: MALAYSIA
+                      - generic [ref=e275]: MALDIVES
+                      - generic [ref=e276]: MALTA
+                      - generic [ref=e277]: MANILA
+                      - generic [ref=e278]: MARSHALL ISLANDS
+                      - generic [ref=e279]: MARTINIQUE
+                      - generic [ref=e280]: MAURITANIA
+                      - generic [ref=e281]: MAURITIUS
+                      - generic [ref=e282]: MAYOTTE
+                      - generic [ref=e283]: MEXICO
+                      - generic [ref=e284]: MICRONESIA, FEDERATED STATES OF
+                      - generic [ref=e285]: MOLDOVA, REPUBLIC OF
+                      - generic [ref=e286]: MONACO
+                      - generic [ref=e287]: MONGOLIA
+                      - generic [ref=e288]: MONTENEGRO
+                      - generic [ref=e289]: MONTSERRAT
+                      - generic [ref=e290]: MOROCCO
+                      - generic [ref=e291]: MOZAMBIQUE
+                      - generic [ref=e292]: NAMIBIA
+                      - generic [ref=e293]: NAURU
+                      - generic [ref=e294]: NEPAL
+                      - generic [ref=e295]: NETHERLANDS
+                      - generic [ref=e296]: NETHERLANDS ANTILLES
+                      - generic [ref=e297]: NEW CALEDONIA
+                      - generic [ref=e298]: NEW SOUTH WALES
+                      - generic [ref=e299]: NEW YORK
+                      - generic [ref=e300]: NEW ZEALAND
+                      - generic [ref=e301]: NICARAGUA
+                      - generic [ref=e302]: NIGERIA
+                      - generic [ref=e303]: NIUE
+                      - generic [ref=e304]: NORFOLK ISLAND
+                      - generic [ref=e305]: NORTHERN MARIANA ISLANDS
+                      - generic [ref=e306]: NORWAY
+                      - generic [ref=e307]: OMAN
+                      - generic [ref=e308]: PAKISTAN
+                      - generic [ref=e309]: PALAU
+                      - generic [ref=e310]: PANAMA
+                      - generic [ref=e311]: PAPUA NEW GUINEA
+                      - generic [ref=e312]: PARAGUAY
+                      - generic [ref=e313]: PARIS
+                      - generic [ref=e314]: PERU
+                      - generic [ref=e315]: PHILIPPINES
+                      - generic [ref=e316]: PITCAIRN
+                      - generic [ref=e317]: POLAND
+                      - generic [ref=e318]: PORTUGAL
+                      - generic [ref=e319]: PUERTO RICO
+                      - generic [ref=e320]: QUEENSLAND
+                      - generic [ref=e321]: REUNION
+                      - generic [ref=e322]: ROMANIA
+                      - generic [ref=e323]: ROME
+                      - generic [ref=e324]: RWANDA
+                      - generic [ref=e325]: SAINT BARTHÉLEMY
+                      - generic [ref=e326]: SAINT KITTA & NEVIS
+                      - generic [ref=e327]: SAINT LUCIA
+                      - generic [ref=e328]: SAINT MARTIN (FRENCH PART)
+                      - generic [ref=e329]: SAINT THOMAS
+                      - generic [ref=e330]: SAINT VINCENT & THE GRENADINES
+                      - generic [ref=e331]: SAMOA
+                      - generic [ref=e332]: SAN MARINO
+                      - generic [ref=e333]: SAO TOME & PRINCIPE
+                      - generic [ref=e334]: SAUDI ARABIA
+                      - generic [ref=e335]: SENEGAL
+                      - generic [ref=e336]: SERBIA
+                      - generic [ref=e337]: SEYCHELLES
+                      - generic [ref=e338]: SIERRA LEONE
+                      - generic [ref=e339]: SINGAPORE
+                      - generic [ref=e340]: SINT MAARTEN (DUTCH PART)
+                      - generic [ref=e341]: SLOVAKIA
+                      - generic [ref=e342]: SLOVENIA
+                      - generic [ref=e343]: SOLOMON ISLANDS
+                      - generic [ref=e344]: SOUTH AFRICA
+                      - generic [ref=e345]: SOUTH AUSTRALIA
+                      - generic [ref=e346]: SOUTH KOREA
+                      - generic [ref=e347]: SPAIN
+                      - generic [ref=e348]: SRI LANKA
+                      - generic [ref=e349]: ST. HELENA
+                      - generic [ref=e350]: ST. PIERRE AND MIQUELON
+                      - generic [ref=e351]: SURINAME
+                      - generic [ref=e352]: SWAZILAND
+                      - generic [ref=e353]: SWEDEN
+                      - generic [ref=e354]: SWITZERLAND
+                      - generic [ref=e355]: TAIWAN
+                      - generic [ref=e356]: TAJIKISTAN
+                      - generic [ref=e357]: TANZANIA
+                      - generic [ref=e358]: TASMANIA
+                      - generic [ref=e359]: THAILAND
+                      - generic [ref=e360]: TIBET
+                      - generic [ref=e361]: TOGO
+                      - generic [ref=e362]: TOKELAU
+                      - generic [ref=e363]: TOKYO
+                      - generic [ref=e364]: TONGA
+                      - generic [ref=e365]: TRINIDAD & TOBAGO
+                      - generic [ref=e366]: TUNISIA
+                      - generic [ref=e367]: TURKEY
+                      - generic [ref=e368]: TURKMENISTAN
+                      - generic [ref=e369]: TURKS AND CAICOS ISLANDS
+                      - generic [ref=e370]: TUVALU
+                      - generic [ref=e371]: UGANDA
+                      - generic [ref=e372]: UNITED KINGDOM
+                      - generic [ref=e373]: UNITED STATES
+                      - generic [ref=e374]: UNITED STATES MINOR OUTLYING ISLANDS
+                      - generic [ref=e375]: URUGUAY
+                      - generic [ref=e376]: UZBEKISTAN
+                      - generic [ref=e377]: VANUATU
+                      - generic [ref=e378]: VATICAN CITY
+                      - generic [ref=e379]: VICTORIA
+                      - generic [ref=e380]: VIETNAM
+                      - generic [ref=e381]: VIRGIN ISLANDS (BRITISH)
+                      - generic [ref=e382]: VIRGIN ISLANDS (US)
+                      - generic [ref=e383]: WESTERN AUSTRALIA
+                      - generic [ref=e384]: ZAMBIA
+                      - generic [ref=e385]: ZIMBABWE
+                - generic [ref=e387]:
+                  - generic [ref=e389]:
+                    - generic [ref=e390] [cursor=pointer]:
+                      - paragraph [ref=e392]: Departure Date*
+                      - link " i" [ref=e393]:
+                        - /url: javascript:void(0)
+                    - textbox "Departure Date*  i" [ref=e394] [cursor=pointer]:
+                      - /placeholder: DD/MM/YYYY
+                  - generic [ref=e396]:
+                    - generic [ref=e397] [cursor=pointer]:
+                      - paragraph [ref=e399]: Return Date*
+                      - link " i" [ref=e400]:
+                        - /url: javascript:void(0)
+                    - textbox "Return Date*  i" [ref=e401] [cursor=pointer]:
+                      - /placeholder: DD/MM/YYYY
+              - paragraph [ref=e404]:
+                - generic [ref=e405]:
+                  - text: What are the ages of all travellers?*
+                  - link " i" [ref=e406] [cursor=pointer]:
+                    - /url: javascript:void(0)
+              - generic [ref=e408]:
+                - generic [ref=e410]:
+                  - spinbutton "Text input field" [ref=e415]
+                  - spinbutton "Text input field" [ref=e420]
+                  - button [ref=e422] [cursor=pointer]
+                - button "GET A QUOTE" [ref=e426] [cursor=pointer]
+            - paragraph [ref=e431]
+        - generic [ref=e432]:
+          - generic [ref=e435]:
+            - generic [ref=e436]:
+              - heading "Award-winning travel insurance" [level=2] [ref=e437]
+              - paragraph [ref=e438]: Help protect your trip knowing we’ve been recognised with a variety of awards in a range of categories.
+            - img "Travel Insurance - Landing page - Awards Panel" [ref=e440]
+          - generic [ref=e446]:
+            - article [ref=e447]:
+              - paragraph [ref=e450]:
+                - text: Use Qantas Points
+                - link "Open disclaimer number 3" [ref=e452] [cursor=pointer]:
+                  - /url: "#5AL6bG5ZSrTqKJdxUsBgh8"
+                  - superscript [ref=e453]: "3"
+                - text: or cash to help protect your trip
+            - article [ref=e454]:
+              - paragraph [ref=e457]:
+                - text: Earn Qantas Points for taking out a policy
+                - link "Open disclaimer number 1" [ref=e459] [cursor=pointer]:
+                  - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                  - superscript [ref=e460]: "1"
+            - article [ref=e461]:
+              - paragraph [ref=e464]:
+                - text: Plus, earn 1 point per $1 value of your premium
+                - link "Open disclaimer number 1" [ref=e466] [cursor=pointer]:
+                  - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                  - superscript [ref=e467]: "1"
+          - generic [ref=e469]:
+            - heading "Our travel insurance policies" [level=2] [ref=e471]
+            - generic [ref=e472]:
+              - article [ref=e474]:
+                - generic [ref=e475]:
+                  - heading "International Comprehensive" [level=3] [ref=e477]: International Comprehensive
+                  - generic [ref=e479]:
+                    - generic [ref=e480]:
+                      - list [ref=e482]:
+                        - listitem [ref=e483]:
+                          - generic [ref=e485]: Unlimited emergency overseas medical expenses
+                        - listitem [ref=e486]:
+                          - generic [ref=e488]: Unlimited trip cancellation costs
+                        - listitem [ref=e489]:
+                          - generic [ref=e491]: Rental car excess cover up to $8,000 per policy
+                        - listitem [ref=e492]:
+                          - generic [ref=e494]: Luggage and personal effects cover up to $15,000
+                        - listitem [ref=e495]:
+                          - generic [ref=e497]:
+                            - text: Children under 12 covered for free
+                            - link "Open disclaimer number 4" [ref=e499] [cursor=pointer]:
+                              - /url: "#7KajJmxLKG1bJlFrq4U7iZ"
+                              - superscript [ref=e500]: "4"
+                        - listitem [ref=e501]:
+                          - generic [ref=e503]:
+                            - text: Earn up to 15,000 Qantas Points when you take out a new policy.
+                            - link "Open disclaimer number 1" [ref=e505] [cursor=pointer]:
+                              - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                              - superscript [ref=e506]: "1"
+                            - text: Plus earn 1 point per $1 spent on your premium.
+                        - listitem [ref=e507]:
+                          - generic [ref=e509]:
+                            - text: View
+                            - link "Product Disclosure Statement" [ref=e510] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                        - listitem [ref=e511]:
+                          - generic [ref=e513]:
+                            - text: View
+                            - link "Target Market Determination" [ref=e514] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                      - paragraph [ref=e516]: This is a summary of cover only. See the PDS for full details of benefits, limits / sub-limits, exclusions and key risks.
+                    - generic [ref=e517]:
+                      - link "Get a quote" [ref=e518] [cursor=pointer]:
+                        - /url: /travel-insurance/quote
+                      - link "Learn more" [ref=e519] [cursor=pointer]:
+                        - /url: /travel-insurance/international
+              - article [ref=e521]:
+                - generic [ref=e522]:
+                  - heading "Australian Comprehensive" [level=3] [ref=e524]: Australian Comprehensive
+                  - generic [ref=e526]:
+                    - generic [ref=e527]:
+                      - list [ref=e529]:
+                        - listitem [ref=e530]:
+                          - generic [ref=e532]: Up to $5,000 trip cancellation costs
+                        - listitem [ref=e533]:
+                          - generic [ref=e535]: Rental car excess cover up to $8,000 per policy
+                        - listitem [ref=e536]:
+                          - generic [ref=e538]: Luggage and personal effects cover up to $5,000
+                        - listitem [ref=e539]:
+                          - generic [ref=e541]:
+                            - text: Children under 12 covered for free
+                            - link "Open disclaimer number 4" [ref=e543] [cursor=pointer]:
+                              - /url: "#7KajJmxLKG1bJlFrq4U7iZ"
+                              - superscript [ref=e544]: "4"
+                        - listitem [ref=e545]:
+                          - generic [ref=e547]:
+                            - text: Earn up to 15,000 Qantas Points when you take out a new policy.
+                            - link "Open disclaimer number 1" [ref=e549] [cursor=pointer]:
+                              - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                              - superscript [ref=e550]: "1"
+                            - text: Plus earn 1 point per $1 spent on your premium.
+                        - listitem [ref=e551]:
+                          - generic [ref=e553]:
+                            - text: View
+                            - link "Product Disclosure Statement" [ref=e554] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                        - listitem [ref=e555]:
+                          - generic [ref=e557]:
+                            - text: View
+                            - link "Target Market Determination" [ref=e558] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                      - paragraph [ref=e560]: This is a summary of cover only. See the PDS for full details of benefits, limits / sub-limits, exclusions and key risks.
+                    - generic [ref=e561]:
+                      - link "Get a quote" [ref=e562] [cursor=pointer]:
+                        - /url: /travel-insurance/quote
+                      - link "Learn more" [ref=e563] [cursor=pointer]:
+                        - /url: /travel-insurance/australian
+              - article [ref=e565]:
+                - generic [ref=e566]:
+                  - heading "Annual Multi Trip" [level=3] [ref=e568]: Annual Multi Trip
+                  - generic [ref=e570]:
+                    - generic [ref=e571]:
+                      - list [ref=e573]:
+                        - listitem [ref=e574]:
+                          - generic [ref=e576]:
+                            - text: Cover for unlimited trips in a 12 month period (max limit of 45 days for each trip)
+                            - link "Open disclaimer number 5" [ref=e578] [cursor=pointer]:
+                              - /url: "#7EJyTbVbJZmdA0z18TEnFd"
+                              - superscript [ref=e579]: "5"
+                        - listitem [ref=e580]:
+                          - generic [ref=e582]: Unlimited emergency overseas medical expenses
+                        - listitem [ref=e583]:
+                          - generic [ref=e585]: Unlimited trip cancellation costs
+                        - listitem [ref=e586]:
+                          - generic [ref=e588]: Rental car excess cover up to $8,000 (per trip, per policy)
+                        - listitem [ref=e589]:
+                          - generic [ref=e591]: Luggage and personal effects cover up to $15,000
+                        - listitem [ref=e592]:
+                          - generic [ref=e594]:
+                            - text: Children under 12 covered for free
+                            - link "Open disclaimer number 4" [ref=e596] [cursor=pointer]:
+                              - /url: "#7KajJmxLKG1bJlFrq4U7iZ"
+                              - superscript [ref=e597]: "4"
+                        - listitem [ref=e598]:
+                          - generic [ref=e600]:
+                            - text: Earn up to 15,000 Qantas Points when you take out a new policy.
+                            - link "Open disclaimer number 1" [ref=e602] [cursor=pointer]:
+                              - /url: "#5Ts3eANDXsbXlIEBh8q0jw"
+                              - superscript [ref=e603]: "1"
+                            - text: Plus earn 1 point per $1 spent on your premium.
+                        - listitem [ref=e604]:
+                          - generic [ref=e606]:
+                            - text: View
+                            - link "Product Disclosure Statement" [ref=e607] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                        - listitem [ref=e608]:
+                          - generic [ref=e610]:
+                            - text: View
+                            - link "Target Market Determination" [ref=e611] [cursor=pointer]:
+                              - /url: /policy-documents/travel-insurance
+                      - paragraph [ref=e613]: This is a summary of cover only. See the PDS for full details of benefits, limits / sub-limits, exclusions and key risks.
+                    - generic [ref=e614]:
+                      - link "Get a quote" [ref=e615] [cursor=pointer]:
+                        - /url: /travel-insurance/quote
+                      - link "Learn more" [ref=e616] [cursor=pointer]:
+                        - /url: /travel-insurance/annual-multi-trip
+          - generic [ref=e617]:
+            - generic [ref=e619]:
+              - heading "Our travel insurance covers explained…" [level=2] [ref=e621]
+              - tablist [ref=e622]:
+                - tab "International Travel" [selected] [ref=e623]
+                - tab "Domestic Travel" [ref=e624] [cursor=pointer]
+                - tab "Annual Multi Trip" [ref=e625] [cursor=pointer]
+            - tabpanel "International Travel" [ref=e626]:
+              - generic [ref=e630]:
+                - generic [ref=e631]:
+                  - article [ref=e632]:
+                    - generic [ref=e634]:
+                      - heading "Emergency Medical Expenses" [level=3] [ref=e635]
+                      - paragraph [ref=e637]: Unlimited cover for emergency overseas medical expenses if you get sick or injured while on your trip.
+                  - article [ref=e638]:
+                    - generic [ref=e640]:
+                      - heading "Cancellation Costs" [level=3] [ref=e641]
+                      - paragraph [ref=e643]: Unlimited cover for trip cancellation costs if you get sick before or while you’re on your trip.
+                  - article [ref=e644]:
+                    - generic [ref=e646]:
+                      - heading "Rental car excess" [level=3] [ref=e647]
+                      - paragraph [ref=e649]: Up to $8,000 (per policy) to cover the insurance excess if you have an accident or if the car is stolen.
+                  - article [ref=e650]:
+                    - generic [ref=e652]:
+                      - heading "Luggage & personal effects" [level=3] [ref=e653]
+                      - paragraph [ref=e655]: Up to $15,000 cover if your luggage is lost, stolen or damaged while travelling, plus up to $1,600 to replace any essentials if your luggage is delayed by more than 6 hours.
+                  - article [ref=e656]:
+                    - generic [ref=e658]:
+                      - heading "24/7 Emergency Assistance" [level=3] [ref=e659]
+                      - paragraph [ref=e661]: Dedicated emergency assistance team, utilising a global network of providers including doctors if you need help while overseas.
+                - generic [ref=e662]:
+                  - link "Read our FAQs" [ref=e663] [cursor=pointer]:
+                    - /url: /help-and-support/travel-insurance
+                  - paragraph [ref=e666]:
+                    - text: This is a summary of cover only. Please read the
+                    - link "PDS" [ref=e667] [cursor=pointer]:
+                      - /url: /policy-documents/travel-insurance
+                    - text: for full details of benefits, limits / sub-limits, exclusions and key risks.
+          - generic [ref=e670]:
+            - generic [ref=e671]:
+              - heading "Customer Testimonials" [level=2] [ref=e672]
+              - paragraph [ref=e674]: Read what other members have to say about their experiences with Qantas Travel Insurance
+            - generic [ref=e675]:
+              - article [ref=e676]:
+                - generic [ref=e678]:
+                  - heading "Lost bracelet at Mardi Gras Australia" [level=3] [ref=e680]
+                  - generic [ref=e682]:
+                    - paragraph [ref=e683]: Tracey went to the Mardi Gras parade while she was on holidays and realised her Pandora bracelet was missing. Fortunately, her Qantas Travel Insurance policy included cover for personal effects.
+                    - paragraph [ref=e684]: “My claim was settled quickly, I received a full payout, which enabled me to start rebuilding my bracelet.”
+                    - paragraph [ref=e685]: Tracey P, March 2025
+              - article [ref=e686]:
+                - generic [ref=e688]:
+                  - heading "Medical emergency in Norway" [level=3] [ref=e690]
+                  - generic [ref=e692]:
+                    - paragraph [ref=e693]: Anne's holiday was cut short by a viral illness that prevented her to join the Arctic Circle cruise that was planned for the very next day. She had to cancel the rest of her trip, incurring cancellation costs. We were able to quickly settle her claim and reimburse her for those expenses.
+                    - paragraph [ref=e694]: “When I called the emergency number, they were very helpful and immediately followed up. The claiming process was simple, and our claim was processed very quickly.”
+                    - paragraph [ref=e695]: Anne M, November 2024
+              - article [ref=e696]:
+                - generic [ref=e698]:
+                  - heading "Trip cancellation to Indonesia" [level=3] [ref=e700]
+                  - generic [ref=e702]:
+                    - paragraph [ref=e703]: Fiona's Indonesian getaway had to be put on hold when her pet became unwell and needed her care. Fortunately, her Qantas Travel Insurance policy included trip cancellation, so we were able to help cover the costs of her unforeseen change of plans, ensuring she could focus on her pet's recovery.
+                    - paragraph [ref=e704]: “Purchasing the insurance online was a seamless process, and I made a change which was super easy. The submission process online was user-friendly and very easy to follow. My claim was settled in a very reasonable timeframe.”
+                    - paragraph [ref=e705]: Fiona R, January 2025
+            - link "Get a quote" [ref=e707] [cursor=pointer]:
+              - /url: /travel-insurance/quote
+          - generic [ref=e710]:
+            - heading "Already have a Qantas Travel Insurance policy?" [level=2] [ref=e712]
+            - generic [ref=e713]:
+              - article [ref=e714]:
+                - generic [ref=e716]:
+                  - heading "Manage your policy" [level=3] [ref=e718]
+                  - generic [ref=e720]:
+                    - paragraph [ref=e721]: To change or cancel your policy, refer to your confirmation email or contact us.
+                    - paragraph [ref=e722]:
+                      - link "Manage your policy" [ref=e723] [cursor=pointer]:
+                        - /url: /travel-insurance/select-date/manage-policy
+                    - paragraph
+              - article [ref=e724]:
+                - generic [ref=e726]:
+                  - heading "Make a claim" [level=3] [ref=e728]
+                  - generic [ref=e730]:
+                    - paragraph [ref=e731]: Claims can be lodged 24 hours a day, 7 days a week. They can be lodged in Australia, overseas or when you return home.
+                    - paragraph [ref=e732]:
+                      - link "Make a claim" [ref=e733] [cursor=pointer]:
+                        - /url: /travel-insurance/select-date/claims
+              - article [ref=e734]:
+                - generic [ref=e736]:
+                  - heading "Travel support" [level=3] [ref=e738]
+                  - generic [ref=e740]:
+                    - paragraph [ref=e741]:
+                      - text: See the
+                      - link "latest travel alerts" [ref=e742] [cursor=pointer]:
+                        - /url: /travel-insurance/select-date/travel-alerts
+                      - text: related to our travel insurance coverage or if you need help while travelling, contact our Emergency Assistance team.
+                    - paragraph [ref=e743]:
+                      - link "Emergency Assistance" [ref=e744] [cursor=pointer]:
+                        - /url: /travel-insurance/select-date/emergency-assistance
+          - generic [ref=e746]:
+            - heading "Frequently Asked Questions" [level=2] [ref=e747]
+            - generic [ref=e748]:
+              - heading "Why should I consider travel insurance?" [level=2] [ref=e750]:
+                - button "Why should I consider travel insurance?" [ref=e751] [cursor=pointer]: Why should I consider travel insurance?
+              - heading "Does Qantas Travel Insurance cover COVID-19?" [level=2] [ref=e754]:
+                - button "Does Qantas Travel Insurance cover COVID-19?" [ref=e755] [cursor=pointer]: Does Qantas Travel Insurance cover COVID-19?
+              - heading "Which adventure activities are covered?" [level=2] [ref=e758]:
+                - button "Which adventure activities are covered?" [ref=e759] [cursor=pointer]: Which adventure activities are covered?
+              - heading "Does Qantas Travel Insurance cover cruises?" [level=2] [ref=e762]:
+                - button "Does Qantas Travel Insurance cover cruises?" [ref=e763] [cursor=pointer]: Does Qantas Travel Insurance cover cruises?
+              - heading "Can I buy Qantas Travel Insurance even though my trip has already started?" [level=2] [ref=e766]:
+                - button "Can I buy Qantas Travel Insurance even though my trip has already started?" [ref=e767] [cursor=pointer]: Can I buy Qantas Travel Insurance even though my trip has already started?
+              - heading "Can I use Qantas Points to take out a travel insurance policy?" [level=2] [ref=e770]:
+                - button "Can I use Qantas Points to take out a travel insurance policy?" [ref=e771] [cursor=pointer]: Can I use Qantas Points to take out a travel insurance policy?
+              - heading "Can seniors take out Qantas Travel Insurance?" [level=2] [ref=e774]:
+                - button "Can seniors take out Qantas Travel Insurance?" [ref=e775] [cursor=pointer]: Can seniors take out Qantas Travel Insurance?
+              - heading "How much is travel insurance?" [level=2] [ref=e778]:
+                - button "How much is travel insurance?" [ref=e779] [cursor=pointer]: How much is travel insurance?
+              - heading "What travel insurance products does Qantas Travel Insurance offer?" [level=2] [ref=e782]:
+                - button "What travel insurance products does Qantas Travel Insurance offer?" [ref=e783] [cursor=pointer]: What travel insurance products does Qantas Travel Insurance offer?
+              - heading "Can I buy Qantas Travel Insurance online?" [level=2] [ref=e786]:
+                - button "Can I buy Qantas Travel Insurance online?" [ref=e787] [cursor=pointer]: Can I buy Qantas Travel Insurance online?
+            - link "More FAQs" [ref=e790] [cursor=pointer]:
+              - /url: /help-and-support/travel-insurance
+        - generic [ref=e794]:
+          - heading "Important Information" [level=2] [ref=e795]
+          - generic [ref=e796]:
+            - generic [ref=e797]:
+              - paragraph [ref=e798]:
+                - text: You must be a Qantas Frequent Flyer to earn and use Qantas Points. A joining fee may apply. Membership and points are subject to the Qantas Frequent Flyer program
+                - link "Terms and Conditions" [ref=e799] [cursor=pointer]:
+                  - /url: https://www.qantas.com/au/en/frequent-flyer/discover-and-join/terms-and-conditions.html
+                - text: .
+              - paragraph [ref=e800]:
+                - text: Qantas Travel Insurance is issued by AIG Australia Limited ABN 93 004 727 753, AFSL 381686 (“AIG”). Qantas Airways Limited is an authorised representative (AR 261363) of AIG. This is general advice only and your objectives, financial situation or needs have not been taken into account. You should consider whether the advice is suitable for you and your personal circumstances. Before making any decision to buy the travel insurance, you should read the
+                - link "Product Disclosure Statement (PDS)" [ref=e801] [cursor=pointer]:
+                  - /url: https://insurance.qantas.com/policy-documents/travel-insurance
+                - text: ","
+                - link "Target Market Determination (TMD)" [ref=e802] [cursor=pointer]:
+                  - /url: https://insurance.qantas.com/policy-documents/travel-insurance
+                - text: and
+                - link "Financial Services Guide (FSG)" [ref=e803] [cursor=pointer]:
+                  - /url: https://insurance.qantas.com/policy-documents/travel-insurance
+                - text: .
+            - button "View all important information" [ref=e805] [cursor=pointer]:
+              - generic [ref=e806]: View all important information
+    - contentinfo [ref=e807]:
+      - generic [ref=e808]:
+        - link "Visit the homepage" [ref=e809] [cursor=pointer]:
+          - /url: /
+        - link "Back to top" [ref=e811] [cursor=pointer]:
+          - /url: "#rootHeader"
+        - generic [ref=e812]:
+          - generic [ref=e813]:
+            - link "Health Insurance" [ref=e814] [cursor=pointer]:
+              - /url: /health-insurance
+            - list [ref=e815]:
+              - listitem [ref=e816]:
+                - link "Policy booklet" [ref=e817] [cursor=pointer]:
+                  - /url: /health-insurance/policybooklet
+              - listitem [ref=e818]:
+                - link "Privacy notice" [ref=e819] [cursor=pointer]:
+                  - /url: /privacy-notice/health-insurance
+              - listitem [ref=e820]:
+                - link "How to earn Qantas Points" [ref=e821] [cursor=pointer]:
+                  - /url: /wellbeing/abouttheprogram
+              - listitem [ref=e822]:
+                - link "Frequently asked questions" [ref=e823] [cursor=pointer]:
+                  - /url: /help-and-support/health-insurance
+          - generic [ref=e824]:
+            - link "Car Insurance" [ref=e825] [cursor=pointer]:
+              - /url: /car-insurance
+            - list [ref=e826]:
+              - listitem [ref=e827]:
+                - link "Comprehensive" [ref=e828] [cursor=pointer]:
+                  - /url: /car-insurance/comprehensive
+              - listitem [ref=e829]:
+                - link "Third Party" [ref=e830] [cursor=pointer]:
+                  - /url: /car-insurance/third-party
+              - listitem [ref=e831]:
+                - link "Compare options" [ref=e832] [cursor=pointer]:
+                  - /url: /car-insurance/compare
+              - listitem [ref=e833]:
+                - link "Privacy notice" [ref=e834] [cursor=pointer]:
+                  - /url: /privacy-notice/car-insurance
+              - listitem [ref=e835]:
+                - link "Terms and conditions" [ref=e836] [cursor=pointer]:
+                  - /url: /terms-of-use/car-insurance
+              - listitem [ref=e837]:
+                - link "Make a complaint" [ref=e838] [cursor=pointer]:
+                  - /url: /help-and-support/managing-your-car-insurance-policy/what-if-i-want-to-make-a-complaint
+              - listitem [ref=e839]:
+                - link "Frequently asked questions" [ref=e840] [cursor=pointer]:
+                  - /url: /help-and-support/car-insurance
+          - generic [ref=e841]:
+            - link "Home Insurance" [ref=e842] [cursor=pointer]:
+              - /url: /home-insurance
+            - list [ref=e843]:
+              - listitem [ref=e844]:
+                - link "Home and Contents" [ref=e845] [cursor=pointer]:
+                  - /url: /home-insurance/home-contents
+              - listitem [ref=e846]:
+                - link "Home Building" [ref=e847] [cursor=pointer]:
+                  - /url: /home-insurance/building
+              - listitem [ref=e848]:
+                - link "Contents" [ref=e849] [cursor=pointer]:
+                  - /url: /home-insurance/contents
+              - listitem [ref=e850]:
+                - link "Landlord" [ref=e851] [cursor=pointer]:
+                  - /url: /home-insurance/landlord
+              - listitem [ref=e852]:
+                - link "Renters" [ref=e853] [cursor=pointer]:
+                  - /url: /home-insurance/renters
+              - listitem [ref=e854]:
+                - link "Compare options" [ref=e855] [cursor=pointer]:
+                  - /url: /home-insurance/compare
+              - listitem [ref=e856]:
+                - link "Privacy notice" [ref=e857] [cursor=pointer]:
+                  - /url: /privacy-notice/home-insurance
+              - listitem [ref=e858]:
+                - link "Terms and conditions" [ref=e859] [cursor=pointer]:
+                  - /url: /terms-of-use/home-insurance
+              - listitem [ref=e860]:
+                - link "Make a complaint" [ref=e861] [cursor=pointer]:
+                  - /url: /help-and-support/managing-your-home-insurance-policy/what-if-i-want-to-make-a-complaint
+              - listitem [ref=e862]:
+                - link "Frequently asked questions" [ref=e863] [cursor=pointer]:
+                  - /url: /help-and-support/home-insurance
+          - generic [ref=e864]:
+            - link "Life Insurance" [ref=e865] [cursor=pointer]:
+              - /url: /life-insurance
+            - list [ref=e866]:
+              - listitem [ref=e867]:
+                - link "Manage your policy" [ref=e868] [cursor=pointer]:
+                  - /url: /help-and-support/managing-a-life-insurance-policy/managing-your-existing-qantas-life-insurance-policy
+              - listitem [ref=e869]:
+                - link "Make a claim" [ref=e870] [cursor=pointer]:
+                  - /url: /help-and-support/making-a-life-insurance-claim/how-do-i-make-a-claim
+              - listitem [ref=e871]:
+                - link "Frequently asked questions" [ref=e872] [cursor=pointer]:
+                  - /url: /help-and-support/life-insurance
+              - listitem [ref=e873]:
+                - link "Make a complaint" [ref=e874] [cursor=pointer]:
+                  - /url: /help-and-support/life-insurance-complaints/how-do-i-resolve-a-complaint-or-dispute
+              - listitem [ref=e875]:
+                - link "Code of practice" [ref=e876] [cursor=pointer]:
+                  - /url: /help-and-support/life-insurance-code-of-practice/what-is-the-life-insurance-code-of-practice
+              - listitem [ref=e877]:
+                - link "Privacy notice" [ref=e878] [cursor=pointer]:
+                  - /url: /privacy-notice/life-insurance
+          - generic [ref=e879]:
+            - link "Travel Insurance" [ref=e880] [cursor=pointer]:
+              - /url: /travel-insurance
+            - list [ref=e881]:
+              - listitem [ref=e882]:
+                - link "Make a claim" [ref=e883] [cursor=pointer]:
+                  - /url: /travel-insurance/select-date/claims
+              - listitem [ref=e884]:
+                - link "Emergency Assistance" [ref=e885] [cursor=pointer]:
+                  - /url: /travel-insurance/emergency-assistance
+              - listitem [ref=e886]:
+                - link "Manage your policy" [ref=e887] [cursor=pointer]:
+                  - /url: /travel-insurance/manage-policy
+              - listitem [ref=e888]:
+                - link "Privacy notice" [ref=e889] [cursor=pointer]:
+                  - /url: /privacy-notice/travel-insurance
+              - listitem [ref=e890]:
+                - link "Make a complaint" [ref=e891] [cursor=pointer]:
+                  - /url: /travel-insurance/select-date/complaints
+              - listitem [ref=e892]:
+                - link "Earn and Use Qantas Points" [ref=e893] [cursor=pointer]:
+                  - /url: /travel-insurance/qantas-points
+              - listitem [ref=e894]:
+                - link "Frequently asked questions" [ref=e895] [cursor=pointer]:
+                  - /url: https://insurance.qantas.com/help-and-support/travel-insurance
+          - generic [ref=e896]:
+            - link "Wellbeing" [ref=e897] [cursor=pointer]:
+              - /url: /wellbeing
+            - list [ref=e898]:
+              - listitem [ref=e899]:
+                - link "Download the App" [ref=e900] [cursor=pointer]:
+                  - /url: /wellbeing/qantaswellbeingapp#native-apps
+              - listitem [ref=e901]:
+                - link "Our partners" [ref=e902] [cursor=pointer]:
+                  - /url: /wellbeing/partners
+              - listitem [ref=e903]:
+                - link "Terms and conditions" [ref=e904] [cursor=pointer]:
+                  - /url: /termsofuse
+              - listitem [ref=e905]:
+                - link "Privacy policy" [ref=e906] [cursor=pointer]:
+                  - /url: https://www.qantas.com/au/en/support/privacy-and-security.html
+              - listitem [ref=e907]:
+                - link "Frequently asked questions" [ref=e908] [cursor=pointer]:
+                  - /url: /help-and-support/wellbeing
+              - listitem [ref=e909]:
+                - link "Join Qantas Frequent Flyer" [ref=e910] [cursor=pointer]:
+                  - /url: https://www.qantas.com/au/en/frequent-flyer/discover-and-join/join-now.html/code/qantasinsurance
+              - listitem [ref=e911]:
+                - link "Contact Us" [ref=e912] [cursor=pointer]:
+                  - /url: /help-and-support/contact-us/how-can-i-contact-qantas-wellbeing
+        - generic [ref=e913]:
+          - paragraph [ref=e914]: Qantas would like to acknowledge the Traditional Custodians of the local lands and waterways on which we live, work and fly.
+          - paragraph [ref=e915]: We pay our respects to Elders past and present.
+        - generic [ref=e916]: Copyright © 2026 Qantas Insurance, All Rights Reserved.
+  - alert [ref=e917]
